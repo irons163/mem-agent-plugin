@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "mem-agent-plugin",
+  "version": "0.1.0",
+  "description": "Portable, local-first long-term memory for AI coding agents over MCP.",
+  "author": {
+    "name": "Mem Agent Plugin contributors"
+  },
+  "license": "MIT",
+  "keywords": ["memory", "mcp", "agents", "sqlite", "graphiti", "hindsight"]
+}

@@ -1,0 +1,39 @@
+{
+  "name": "mem-agent-plugin",
+  "version": "0.1.0",
+  "description": "Portable, local-first long-term memory for AI coding agents over MCP.",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "overrides": {
+    "esbuild": "0.28.2"
+  },
+  "bin": {
+    "mem-agent-plugin": "dist/server.js"
+  },
+  "scripts": {
+    "build": "tsup",
+    "check": "npm run typecheck && npm run test && npm run build && npm run smoke && npm run validate:plugin",
+    "dev": "tsx src/server.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "smoke": "node scripts/smoke-stdio.mjs",
+    "typecheck": "tsc --noEmit",
+    "validate:plugin": "node scripts/validate-portable-plugin.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.30.0",
+    "@vectorize-io/hindsight-client": "0.9.0",
+    "zod": "4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "ajv": "8.20.0",
+    "tsup": "8.5.1",
+    "tsx": "4.23.11",
+    "typescript": "7.0.2",
+    "vitest": "4.1.10"
+  }
+}

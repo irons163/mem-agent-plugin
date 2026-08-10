@@ -1,0 +1,25 @@
+{
+  "name": "mem-agent-plugin",
+  "version": "0.1.0",
+  "description": "Portable, local-first long-term memory for AI coding agents.",
+  "author": {
+    "name": "Mem Agent Plugin contributors"
+  },
+  "license": "MIT",
+  "keywords": ["memory", "mcp", "agents", "sqlite"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Mem Agent Plugin",
+    "shortDescription": "Shared long-term memory for coding agents.",
+    "longDescription": "Recall and maintain durable project or global context through a local-first MCP server, with SQLite by default and optional external backends.",
+    "developerName": "Mem Agent Plugin contributors",
+    "category": "Productivity",
+    "capabilities": ["Write"],
+    "defaultPrompt": [
+      "Recall what we decided about this project.",
+      "Remember this decision for future tasks.",
+      "Show my durable memories for this project."
+    ]
+  },
+  "mcpServers": "./.mcp.json"
+}
